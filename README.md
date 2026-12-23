@@ -13,6 +13,8 @@ Da imagem ao contorno pronto para o plotter de recorte.
 
 O Nítido tira o fundo da imagem (cor lisa, degradê ou xadrez), alisa bordas falhadas, faz o contorno com poucos nós, tira riscos soltos e linhas repetidas e arruma os adesivos na folha com caminho reto entre eles.
 
+Solte várias imagens de uma vez e ele junta todas em 4 modelos: lado a lado, empilhado, círculo e placa.
+
 Também dá para baixar a imagem sem fundo, em PNG.
 
 Tudo acontece no navegador: a imagem não é enviada para nenhum servidor. O app também funciona sem internet, basta baixar o `index.html`.
