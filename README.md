@@ -1,0 +1,18 @@
+<img src="icone.svg" width="72" alt="">
+
+# Nítido
+
+Da imagem ao contorno pronto para o plotter de recorte.
+
+**Abrir o app: https://joaovitor250p-cloud.github.io/nitido/**
+
+1. Solte a imagem (PNG ou JPG) ou um PDF de recorte.
+2. Escolha o tamanho. Com o cadeado fechado, a outra medida se ajusta sozinha.
+3. Escolha um só ou a folha cheia.
+4. Baixe o PDF e abra no programa de corte.
+
+O Nítido faz o contorno com poucos nós, tira riscos soltos e linhas repetidas e arruma os adesivos na folha com caminho reto entre eles.
+
+Tudo acontece no navegador: a imagem não é enviada para nenhum servidor. O app também funciona sem internet, basta baixar o `index.html`.
+
+Antes de cortar uma folha inteira, teste uma peça na sua máquina, com o overcut desligado.
