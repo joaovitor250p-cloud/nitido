@@ -13,7 +13,7 @@ Da imagem ao contorno pronto para o plotter de recorte.
 
 O Nítido tira o fundo da imagem (cor lisa, degradê ou xadrez), alisa bordas falhadas, faz o contorno com poucos nós, tira riscos soltos e linhas repetidas e arruma os adesivos na folha com caminho reto entre eles.
 
-Mande o símbolo e o nome (juntos ou separados), só o símbolo, ou só escreva um nome: ele cria adesivos novos em 24 modelos, como selo, fita, escudo, louros, carimbo e placa vazada.
+Mande o símbolo e o nome (juntos ou separados), só o símbolo, ou só escreva um nome: ele cria adesivos novos em 60 modelos, para camisa, pequenos (4 a 6 cm), médios (10 cm) e grandes (25 cm). Cada nome puxa um estilo próprio de letra e composição.
 
 Também dá para baixar a imagem sem fundo, em PNG.
 
