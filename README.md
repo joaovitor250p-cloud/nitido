@@ -11,7 +11,9 @@ Da imagem ao contorno pronto para o plotter de recorte.
 3. Escolha um só ou a folha cheia.
 4. Baixe o PDF e abra no programa de corte.
 
-O Nítido faz o contorno com poucos nós, tira riscos soltos e linhas repetidas e arruma os adesivos na folha com caminho reto entre eles.
+O Nítido tira o fundo da imagem (cor lisa, degradê ou xadrez), alisa bordas falhadas, faz o contorno com poucos nós, tira riscos soltos e linhas repetidas e arruma os adesivos na folha com caminho reto entre eles.
+
+Também dá para baixar a imagem sem fundo, em PNG.
 
 Tudo acontece no navegador: a imagem não é enviada para nenhum servidor. O app também funciona sem internet, basta baixar o `index.html`.
 
