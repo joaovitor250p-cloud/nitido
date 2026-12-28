@@ -22,3 +22,5 @@ Tudo acontece no navegador: a imagem não é enviada para nenhum servidor. O app
 Antes de cortar uma folha inteira, teste uma peça na sua máquina, com o overcut desligado.
 
 O botão **Ver na camisa** mostra o adesivo na foto de uma camisa lisa, seguindo dobras, sombra e tecido. A foto fica só no aparelho. Cabem até 6 adesivos na mesma camisa, e o corte sai com um conjunto por cor.
+
+O arquivo já sai espelhado para aplicar na camisa. Para sair no lado normal, desmarque **Espelhado para a camisa**.
